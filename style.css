@@ -1,0 +1,50 @@
+:root {
+  --bg: #fbf8f2;
+  --text: #1d1b18;
+  --muted: #6b645a;
+  --accent: #c2410c;
+  --card: #ffffff;
+  --line: #e7e0d4;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15130f;
+    --text: #efe9df;
+    --muted: #a59d90;
+    --accent: #fb923c;
+    --card: #1f1c17;
+    --line: #34302a;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Noto Sans Telugu", "Noto Sans", system-ui, -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.75;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+header { border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 14px; flex-wrap: wrap; }
+.brand { font-weight: 700; font-size: 26px; color: var(--text); text-decoration: none; }
+.brand small { font-weight: 400; font-size: 15px; color: var(--muted); margin-left: 6px; }
+nav a { color: var(--muted); text-decoration: none; margin-left: 14px; font-size: 16px; }
+nav a:first-child { margin-left: 0; }
+nav a:hover, nav a[aria-current] { color: var(--accent); }
+main { padding: 28px 0 48px; }
+h1 { font-size: 30px; line-height: 1.35; margin: 0 0 8px; }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+p { margin: 0 0 16px; }
+a { color: var(--accent); }
+.lede { color: var(--muted); font-size: 17px; }
+.en { color: var(--muted); font-size: 16px; }
+.cards { display: grid; gap: 12px; margin: 16px 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.card h3 { margin: 0 0 4px; font-size: 19px; }
+.card p { margin: 0; color: var(--muted); font-size: 16px; }
+.empty { color: var(--muted); font-style: italic; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer .wrap { padding-top: 18px; padding-bottom: 28px; }
